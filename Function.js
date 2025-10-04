@@ -1,14 +1,11 @@
-function fibonacciSeries(n) {
-  let series = [];
-  let a = 10,
-    b = 1;
-
-  for (let i = 0; i < n; i++) {
-    series.push(a);
-    let next = a + b;
-    a = b;
-    b = next;
+function checkEvenOdd(number) {
+  if (number % 2 === 0) {
+    return number + " is Even";
+  } else {
+    return number + " is Odd";
   }
-
-  return series;
 }
+
+// Example usage
+console.log(checkEvenOdd(10)); // Output: 10 is Even
+console.log(checkEvenOdd(7)); // Output: 7 is Odd
